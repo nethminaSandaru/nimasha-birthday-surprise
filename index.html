@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#241321">
+  <meta name="description" content="A little birthday surprise for Nimasha Dewmi.">
+  <title>A Little Birthday Surprise for Nimasha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <div id="heart-rain" aria-hidden="true"></div>
+
+  <main>
+    <section class="screen intro active" id="intro">
+      <p class="eyebrow">A little surprise, made with care</p>
+      <div id="countdown" class="countdown">3</div>
+      <h1 class="intro-title"><span>Happy</span><span>Birthday</span><span>to you,</span><em>Nimasha Dewmi</em></h1>
+      <p class="intro-note">A small celebration for your special day ✨</p>
+      <button class="primary-btn" id="continueIntro">Begin the surprise <span>♥</span></button>
+    </section>
+
+    <section class="screen heart-screen" id="heartScreen">
+      <p class="eyebrow">A little something, just for you</p>
+      <button class="big-heart" id="bigHeart" aria-label="Open the birthday surprise">♥</button>
+      <h2>For someone who deserves a lovely day</h2>
+      <p class="soft-text">There's a little surprise waiting inside.<br>Tap the heart when you're ready.</p>
+      <button class="text-btn" id="heartHint">Click the heart <span>♡</span></button>
+    </section>
+
+    <section class="screen celebration" id="celebration">
+      <div class="sparkle">✦　✧　✦</div>
+      <p class="eyebrow">Today is all about celebrating you</p>
+      <h1>Happy Birthday,<br><em>Nimasha!</em></h1>
+      <p class="celebration-copy">May your day be filled with little joys, warm smiles,<br>beautiful surprises and all the happiness you deserve.</p>
+      <div class="cake" aria-hidden="true">🎂</div>
+      <button class="primary-btn" id="openBook">Open your little birthday book <span>→</span></button>
+    </section>
+
+    <section class="screen book-screen" id="bookScreen">
+      <header class="book-header">
+        <p class="eyebrow">A few words for your birthday</p>
+        <h2>A little book for <em>you</em></h2>
+        <p class="soft-text">Turn the pages slowly. Each one holds a wish.</p>
+      </header>
+
+      <div class="book-wrap">
+        <div class="book" id="book">
+          <article class="page current" data-page="0">
+            <div class="page-inner cover">
+              <div class="cover-flower">✿</div>
+              <p class="small-caps">A birthday keepsake</p>
+              <h2>For<br><em>Nimasha Dewmi</em></h2>
+              <p class="cover-date">21 December</p>
+              <div class="cover-line"></div>
+              <p class="cover-foot">Made with warm wishes ♥</p>
+            </div>
+          </article>
+          <article class="page" data-page="1">
+            <div class="page-inner photo-page">
+              <img src="assets/photo-1.jpeg" alt="Birthday photo 1">
+              <p class="caption">A smile that brightens an ordinary moment.</p>
+              <span class="page-number">01</span>
+            </div>
+          </article>
+          <article class="page" data-page="2">
+            <div class="page-inner photo-page">
+              <img src="assets/photo-2.jpeg" alt="Birthday photo 2">
+              <p class="caption">May life give you countless reasons to smile.</p>
+              <span class="page-number">02</span>
+            </div>
+          </article>
+          <article class="page" data-page="3">
+            <div class="page-inner poem-page">
+              <span class="page-flower">✿</span>
+              <h3>A birthday wish</h3>
+              <p>
+                May mornings bring you hope and light,<br>
+                May little things make your heart feel bright.<br>
+                May every dream find room to grow,<br>
+                And may kind people walk with you wherever you go.<br><br>
+                May laughter find you every day,<br>
+                May worries gently drift away.<br>
+                And wherever life may lead you to,<br>
+                May happiness keep finding you.
+              </p>
+              <span class="page-number">03</span>
+            </div>
+          </article>
+          <article class="page" data-page="4">
+            <div class="page-inner photo-page">
+              <img src="assets/photo-3.jpeg" alt="Birthday photo 3">
+              <p class="caption">Keep being wonderfully and unapologetically you.</p>
+              <span class="page-number">04</span>
+            </div>
+          </article>
+          <article class="page" data-page="5">
+            <div class="page-inner photo-page">
+              <img src="assets/photo-4.jpeg" alt="Birthday photo 4">
+              <p class="caption">Wishing you a year as lovely as this moment.</p>
+              <span class="page-number">05</span>
+            </div>
+          </article>
+          <article class="page" data-page="6">
+            <div class="page-inner letter-page">
+              <span class="page-flower">♡</span>
+              <h3>One honest little note</h3>
+              <p>
+                We knew each other from our school days, and there are some feelings
+                I never found the courage to put into words back then. I have always
+                wished good things for you, quietly and sincerely.
+              </p>
+              <p>
+                I don't expect anything from you in return. I simply wanted to make
+                something thoughtful for your birthday and remind you that you are
+                appreciated. I hope the year ahead is gentle with you and brings
+                you everything you are working and wishing for.
+              </p>
+              <p class="signature">Have the loveliest birthday,<br><em>Sandaru</em> ♥</p>
+              <span class="page-number">06</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="book-controls">
+        <button class="secondary-btn" id="prevPage" disabled>← Previous</button>
+        <span id="pageStatus">Cover · 1 / 7</span>
+        <button class="secondary-btn" id="nextPage">Next →</button>
+      </div>
+      <p class="book-tip">You can use the buttons to turn each page.</p>
+    </section>
+
+    <section class="screen final-screen" id="finalScreen">
+      <div class="final-card">
+        <div class="final-icon">✧</div>
+        <p class="eyebrow">A final birthday wish</p>
+        <h1>Keep shining,<br><em>Nimasha.</em></h1>
+        <p>May this new chapter be filled with peace, courage, good health, lovely memories and beautiful beginnings.</p>
+        <p class="final-big">Happy 21st December Birthday! ♥</p>
+        <button class="primary-btn" id="replay">Experience it again ↻</button>
+      </div>
+      <p class="tiny-note">A birthday greeting, shared with no expectations.</p>
+    </section>
+  </main>
+
+  <aside class="music-panel" id="musicPanel">
+    <button class="music-toggle" id="musicToggle" aria-expanded="false">
+      <span class="music-icon">♫</span><span>Music & song meaning</span><span class="chevron">⌄</span>
+    </button>
+    <div class="music-content" id="musicContent" hidden>
+      <p class="music-title">Saiyaara</p>
+      <p class="music-help">Add your legally obtained audio file as <code>assets/saiyaara.mp3</code> to enable playback.</p>
+      <audio id="bgMusic" controls loop preload="none">
+        <source src="assets/saiyaara.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+      <details>
+        <summary>What does “Saiyaara” mean in English?</summary>
+        <p>“Saiyaara” is commonly used to mean a celestial body or a wandering star. The song’s romantic feeling can be understood as describing someone who feels rare and luminous, and the longing, affection and emotional connection they inspire. This is a brief interpretation of the song’s mood, not a line-by-line translation.</p>
+      </details>
+    </div>
+  </aside>
+
+  <footer>Made with care · December 21</footer>
+  <script src="script.js"></script>
+</body>
+</html>
